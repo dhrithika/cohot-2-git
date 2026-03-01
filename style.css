@@ -21,6 +21,15 @@ body {
   font-family: Arial, sans-serif;
 }
 h1{
-  color: rgb(255, 0, 0);
+  color: rgb(25, 180, 113);
 }
-button
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background-color: rgb(156, 203, 132);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
